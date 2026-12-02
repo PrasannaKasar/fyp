@@ -1,0 +1,17 @@
+{
+  "fp32": {
+    "model_bytes": 435653621,
+    "encode_s": 176.3,
+    "questions_per_s": 36.8
+  },
+  "int8": {
+    "model_bytes": 180911061,
+    "encode_s": 124.4,
+    "questions_per_s": 52.2
+  },
+  "fp16": {
+    "model_bytes": 217870325,
+    "encode_s": 1219.2,
+    "questions_per_s": 5.3
+  }
+}

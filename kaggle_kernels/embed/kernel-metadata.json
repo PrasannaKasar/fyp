@@ -1,0 +1,13 @@
+{
+  "id": "prasannakasar/fyp-dpr-embed",
+  "title": "fyp-dpr-embed",
+  "code_file": "embed_kernel.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": ["prasannakasar/fyp-dpr-passages"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

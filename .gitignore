@@ -1,0 +1,14 @@
+# environments and tooling
+.venv/
+.bootstrap/
+dback/.venv/
+.claude/
+.kaggle/
+__pycache__/
+*.pyc
+# large regenerable data (see README for how to recreate)
+data/
+kaggle_dataset/passages_*.tsv
+# credentials
+kaggle.json
+access_token

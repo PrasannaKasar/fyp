@@ -1,0 +1,9 @@
+02:19:57 iot-512m  encoder fp32 : oom
+02:20:37 iot-512m  encoder fp16 : oom
+02:20:45 iot-512m  encoder int8 : oom
+02:21:00 pi4-4g    encoder fp32 : p50=19.43ms p95=24.27ms model_ram=415.8MB peak=794.5MB
+02:21:27 pi4-4g    encoder fp16 : p50=52.95ms p95=72.32ms model_ram=205.4MB peak=582.2MB
+02:21:42 pi4-4g    encoder int8 : p50=14.42ms p95=18.0ms model_ram=267.8MB peak=646.9MB
+02:21:56 phone-6g  encoder fp32 : p50=15.42ms p95=22.72ms model_ram=415.8MB peak=794.9MB
+02:22:17 phone-6g  encoder fp16 : p50=39.1ms p95=54.47ms model_ram=205.4MB peak=582.9MB
+02:22:28 phone-6g  encoder int8 : p50=8.29ms p95=10.28ms model_ram=267.8MB peak=647.4MB

@@ -1,0 +1,96 @@
+02:10:58 iot-512m  flat_fp32   N=    1,000: p50=0.064ms p95=0.072ms ram=3.4MB peak=67MB
+02:10:58 iot-512m  flat_fp16   N=    1,000: p50=0.103ms p95=0.119ms ram=2.1MB peak=40MB
+02:10:58 iot-512m  flat_int8   N=    1,000: p50=0.107ms p95=0.113ms ram=1.4MB peak=40MB
+02:10:58 iot-512m  flat_int4   N=    1,000: p50=0.17ms p95=0.18ms ram=1.0MB peak=40MB
+02:10:58 iot-512m  pq96        N=    1,000: p50=0.049ms p95=0.053ms ram=1.5MB peak=41MB
+02:10:58 iot-512m  hnsw_fp32   N=    1,000: p50=0.093ms p95=0.102ms ram=4.1MB peak=41MB
+02:10:59 iot-512m  hnsw_int8   N=    1,000: p50=0.101ms p95=0.116ms ram=2.0MB peak=40MB
+02:10:59 iot-512m  qhnsw_pq96  N=    1,000: p50=0.057ms p95=0.065ms ram=2.3MB peak=40MB
+02:10:59 iot-512m  flat_fp32   N=   10,000: p50=1.227ms p95=1.435ms ram=29.8MB peak=80MB
+02:11:00 iot-512m  flat_fp16   N=   10,000: p50=1.083ms p95=1.242ms ram=15.3MB peak=51MB
+02:11:00 iot-512m  flat_int8   N=   10,000: p50=0.91ms p95=0.995ms ram=8.0MB peak=40MB
+02:11:01 iot-512m  flat_int4   N=   10,000: p50=1.543ms p95=1.633ms ram=4.3MB peak=40MB
+02:11:01 iot-512m  pq96        N=   10,000: p50=0.237ms p95=0.257ms ram=2.3MB peak=40MB
+02:11:01 iot-512m  hnsw_fp32   N=   10,000: p50=0.308ms p95=0.428ms ram=32.9MB peak=85MB
+02:11:02 iot-512m  hnsw_int8   N=   10,000: p50=0.183ms p95=0.244ms ram=11.0MB peak=41MB
+02:11:02 iot-512m  qhnsw_pq96  N=   10,000: p50=0.091ms p95=0.099ms ram=4.0MB peak=40MB
+02:11:07 iot-512m  flat_fp32   N=  100,000: p50=14.522ms p95=14.798ms ram=293.5MB peak=512MB
+02:11:10 iot-512m  flat_fp16   N=  100,000: p50=9.578ms p95=9.983ms ram=147.1MB peak=315MB
+02:11:14 iot-512m  flat_int8   N=  100,000: p50=9.082ms p95=9.67ms ram=73.9MB peak=168MB
+02:11:19 iot-512m  flat_int4   N=  100,000: p50=15.161ms p95=15.857ms ram=37.3MB peak=95MB
+02:11:20 iot-512m  pq96        N=  100,000: p50=2.062ms p95=2.194ms ram=10.5MB peak=42MB
+02:11:20 iot-512m  hnsw_fp32   N=  100,000: p50=0.558ms p95=0.739ms ram=319.9MB peak=512MB
+02:11:21 iot-512m  hnsw_int8   N=  100,000: p50=0.424ms p95=0.549ms ram=100.2MB peak=221MB
+02:11:21 iot-512m  qhnsw_pq96  N=  100,000: p50=0.149ms p95=0.18ms ram=15.8MB peak=51MB
+02:11:21 iot-512m  flat_fp32   N=1,000,000: oom
+02:11:22 iot-512m  flat_fp16   N=1,000,000: oom
+02:11:22 iot-512m  flat_int8   N=1,000,000: oom
+02:11:41 iot-512m  flat_int4   N=1,000,000: p50=152.957ms p95=156.226ms ram=366.9MB peak=512MB
+02:11:44 iot-512m  pq96        N=1,000,000: p50=19.968ms p95=20.431ms ram=92.9MB peak=206MB
+02:11:44 iot-512m  hnsw_fp32   N=1,000,000: oom
+02:11:45 iot-512m  hnsw_int8   N=1,000,000: oom
+02:11:45 iot-512m  qhnsw_pq96  N=1,000,000: p50=0.308ms p95=0.351ms ram=114.4MB peak=135MB
+02:11:45 pi4-4g    flat_fp32   N=    1,000: p50=0.077ms p95=0.09ms ram=3.4MB peak=41MB
+02:11:46 pi4-4g    flat_fp16   N=    1,000: p50=0.119ms p95=0.177ms ram=2.1MB peak=40MB
+02:11:46 pi4-4g    flat_int8   N=    1,000: p50=0.116ms p95=0.124ms ram=1.4MB peak=41MB
+02:11:46 pi4-4g    flat_int4   N=    1,000: p50=0.185ms p95=0.195ms ram=1.0MB peak=41MB
+02:11:46 pi4-4g    pq96        N=    1,000: p50=0.058ms p95=0.062ms ram=1.5MB peak=41MB
+02:11:46 pi4-4g    hnsw_fp32   N=    1,000: p50=0.097ms p95=0.135ms ram=4.1MB peak=41MB
+02:11:47 pi4-4g    hnsw_int8   N=    1,000: p50=0.109ms p95=0.129ms ram=2.0MB peak=41MB
+02:11:47 pi4-4g    qhnsw_pq96  N=    1,000: p50=0.068ms p95=0.079ms ram=2.3MB peak=41MB
+02:11:48 pi4-4g    flat_fp32   N=   10,000: p50=1.576ms p95=12.0ms ram=29.8MB peak=52MB
+02:11:49 pi4-4g    flat_fp16   N=   10,000: p50=1.908ms p95=8.978ms ram=15.3MB peak=41MB
+02:11:50 pi4-4g    flat_int8   N=   10,000: p50=1.057ms p95=1.231ms ram=8.0MB peak=41MB
+02:11:52 pi4-4g    flat_int4   N=   10,000: p50=1.719ms p95=9.001ms ram=4.3MB peak=41MB
+02:11:52 pi4-4g    pq96        N=   10,000: p50=0.227ms p95=0.241ms ram=2.3MB peak=41MB
+02:11:52 pi4-4g    hnsw_fp32   N=   10,000: p50=0.302ms p95=0.433ms ram=32.8MB peak=54MB
+02:11:52 pi4-4g    hnsw_int8   N=   10,000: p50=0.191ms p95=0.264ms ram=10.9MB peak=41MB
+02:11:52 pi4-4g    qhnsw_pq96  N=   10,000: p50=0.103ms p95=0.113ms ram=4.1MB peak=42MB
+02:11:59 pi4-4g    flat_fp32   N=  100,000: p50=16.558ms p95=29.981ms ram=293.5MB peak=414MB
+02:12:02 pi4-4g    flat_fp16   N=  100,000: p50=10.098ms p95=11.311ms ram=147.1MB peak=169MB
+02:12:06 pi4-4g    flat_int8   N=  100,000: p50=10.355ms p95=10.938ms ram=73.9MB peak=96MB
+02:12:11 pi4-4g    flat_int4   N=  100,000: p50=15.861ms p95=18.763ms ram=37.3MB peak=59MB
+02:12:12 pi4-4g    pq96        N=  100,000: p50=2.111ms p95=2.348ms ram=10.5MB peak=41MB
+02:12:13 pi4-4g    hnsw_fp32   N=  100,000: p50=0.546ms p95=0.717ms ram=319.9MB peak=491MB
+02:12:13 pi4-4g    hnsw_int8   N=  100,000: p50=0.389ms p95=0.53ms ram=100.2MB peak=122MB
+02:12:13 pi4-4g    qhnsw_pq96  N=  100,000: p50=0.157ms p95=0.209ms ram=15.9MB peak=41MB
+02:12:34 pi4-4g    flat_fp32   N=1,000,000: p50=137.746ms p95=147.439ms ram=2930.2MB peak=4096MB
+02:12:48 pi4-4g    flat_fp16   N=1,000,000: p50=97.254ms p95=99.571ms ram=1465.5MB peak=2942MB
+02:13:05 pi4-4g    flat_int8   N=1,000,000: p50=132.531ms p95=144.875ms ram=733.1MB peak=1484MB
+02:13:25 pi4-4g    flat_int4   N=1,000,000: p50=162.478ms p95=165.312ms ram=366.9MB peak=632MB
+02:13:28 pi4-4g    pq96        N=1,000,000: p50=20.511ms p95=21.26ms ram=92.9MB peak=115MB
+02:13:33 pi4-4g    hnsw_fp32   N=1,000,000: p50=0.7ms p95=1.018ms ram=3190.1MB peak=4096MB
+02:13:34 pi4-4g    hnsw_int8   N=1,000,000: p50=0.525ms p95=0.729ms ram=992.9MB peak=1017MB
+02:13:35 pi4-4g    qhnsw_pq96  N=1,000,000: p50=0.301ms p95=0.34ms ram=114.4MB peak=136MB
+02:13:35 phone-6g  flat_fp32   N=    1,000: p50=0.078ms p95=0.085ms ram=3.4MB peak=43MB
+02:13:35 phone-6g  flat_fp16   N=    1,000: p50=0.118ms p95=0.123ms ram=2.1MB peak=42MB
+02:13:35 phone-6g  flat_int8   N=    1,000: p50=0.121ms p95=0.126ms ram=1.4MB peak=42MB
+02:13:35 phone-6g  flat_int4   N=    1,000: p50=0.187ms p95=0.192ms ram=1.0MB peak=42MB
+02:13:35 phone-6g  pq96        N=    1,000: p50=0.063ms p95=0.069ms ram=1.5MB peak=42MB
+02:13:36 phone-6g  hnsw_fp32   N=    1,000: p50=0.105ms p95=0.126ms ram=4.1MB peak=42MB
+02:13:36 phone-6g  hnsw_int8   N=    1,000: p50=0.117ms p95=0.147ms ram=2.0MB peak=43MB
+02:13:36 phone-6g  qhnsw_pq96  N=    1,000: p50=0.074ms p95=0.084ms ram=2.2MB peak=42MB
+02:13:36 phone-6g  flat_fp32   N=   10,000: p50=0.939ms p95=1.001ms ram=29.8MB peak=55MB
+02:13:37 phone-6g  flat_fp16   N=   10,000: p50=1.795ms p95=1.93ms ram=15.3MB peak=42MB
+02:13:38 phone-6g  flat_int8   N=   10,000: p50=1.073ms p95=1.092ms ram=8.0MB peak=42MB
+02:13:38 phone-6g  flat_int4   N=   10,000: p50=1.705ms p95=1.717ms ram=4.3MB peak=42MB
+02:13:39 phone-6g  pq96        N=   10,000: p50=0.246ms p95=0.311ms ram=2.3MB peak=42MB
+02:13:39 phone-6g  hnsw_fp32   N=   10,000: p50=0.3ms p95=0.414ms ram=32.9MB peak=55MB
+02:13:39 phone-6g  hnsw_int8   N=   10,000: p50=0.19ms p95=0.261ms ram=10.9MB peak=42MB
+02:13:39 phone-6g  qhnsw_pq96  N=   10,000: p50=0.091ms p95=0.124ms ram=4.0MB peak=42MB
+02:13:43 phone-6g  flat_fp32   N=  100,000: p50=11.13ms p95=11.883ms ram=293.5MB peak=319MB
+02:13:47 phone-6g  flat_fp16   N=  100,000: p50=10.387ms p95=10.635ms ram=147.1MB peak=170MB
+02:13:51 phone-6g  flat_int8   N=  100,000: p50=14.445ms p95=17.514ms ram=73.9MB peak=97MB
+02:13:57 phone-6g  flat_int4   N=  100,000: p50=17.332ms p95=20.567ms ram=37.3MB peak=60MB
+02:13:58 phone-6g  pq96        N=  100,000: p50=2.182ms p95=2.328ms ram=10.5MB peak=43MB
+02:13:59 phone-6g  hnsw_fp32   N=  100,000: p50=0.535ms p95=0.713ms ram=319.9MB peak=343MB
+02:13:59 phone-6g  hnsw_int8   N=  100,000: p50=0.388ms p95=0.512ms ram=100.2MB peak=123MB
+02:13:59 phone-6g  qhnsw_pq96  N=  100,000: p50=0.156ms p95=0.21ms ram=15.9MB peak=42MB
+02:14:16 phone-6g  flat_fp32   N=1,000,000: p50=111.888ms p95=115.307ms ram=2930.2MB peak=4757MB
+02:17:12 phone-6g  flat_fp16   N=1,000,000: p50=95.692ms p95=110.576ms ram=1465.5MB peak=1491MB
+02:17:33 phone-6g  flat_int8   N=1,000,000: p50=121.965ms p95=135.317ms ram=733.1MB peak=757MB
+02:17:56 phone-6g  flat_int4   N=1,000,000: p50=152.42ms p95=159.575ms ram=366.9MB peak=452MB
+02:18:04 phone-6g  pq96        N=1,000,000: p50=19.665ms p95=20.262ms ram=92.9MB peak=116MB
+02:18:14 phone-6g  hnsw_fp32   N=1,000,000: p50=0.685ms p95=0.964ms ram=3190.1MB peak=5519MB
+02:18:20 phone-6g  hnsw_int8   N=1,000,000: p50=0.492ms p95=0.688ms ram=993.0MB peak=1021MB
+02:18:25 phone-6g  qhnsw_pq96  N=1,000,000: p50=0.304ms p95=0.354ms ram=114.3MB peak=137MB

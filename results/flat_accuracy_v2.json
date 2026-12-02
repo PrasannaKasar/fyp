@@ -1,0 +1,50 @@
+{
+  "1000": {
+    "questions": 255,
+    "exact_search_seconds": 0.01,
+    "answer@1": 98.04,
+    "positive@1": 98.04,
+    "answer@5": 99.61,
+    "positive@5": 99.61,
+    "answer@20": 99.61,
+    "positive@20": 99.61,
+    "answer@100": 100.0,
+    "positive@100": 100.0
+  },
+  "10000": {
+    "questions": 2572,
+    "exact_search_seconds": 0.25,
+    "answer@1": 91.95,
+    "positive@1": 90.4,
+    "answer@5": 98.17,
+    "positive@5": 98.02,
+    "answer@20": 99.38,
+    "positive@20": 99.38,
+    "answer@100": 99.65,
+    "positive@100": 99.69
+  },
+  "100000": {
+    "questions": 6489,
+    "exact_search_seconds": 6.79,
+    "answer@1": 83.65,
+    "positive@1": 81.29,
+    "answer@5": 94.95,
+    "positive@5": 94.54,
+    "answer@20": 97.66,
+    "positive@20": 97.35,
+    "answer@100": 98.88,
+    "positive@100": 98.75
+  },
+  "1000000": {
+    "questions": 6489,
+    "exact_search_seconds": 61.44,
+    "answer@1": 73.69,
+    "positive@1": 69.87,
+    "answer@5": 90.63,
+    "positive@5": 89.27,
+    "answer@20": 95.28,
+    "positive@20": 94.36,
+    "answer@100": 97.67,
+    "positive@100": 96.99
+  }
+}

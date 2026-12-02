@@ -1,0 +1,44 @@
+[
+  {
+    "variant": "fp32",
+    "n": 100000,
+    "questions": 6489,
+    "model_bytes": 435653621,
+    "encode_s": 176.3,
+    "questions_per_s": 36.8,
+    "cosine_vs_fp32_min": 1.0,
+    "cosine_vs_fp32_mean": 1.0,
+    "answer@1": 83.65,
+    "answer@5": 94.95,
+    "answer@20": 97.66,
+    "answer@100": 98.88
+  },
+  {
+    "variant": "fp16",
+    "n": 100000,
+    "questions": 6489,
+    "model_bytes": 217870325,
+    "encode_s": 1219.2,
+    "questions_per_s": 5.3,
+    "cosine_vs_fp32_min": 1.0,
+    "cosine_vs_fp32_mean": 1.0,
+    "answer@1": 83.68,
+    "answer@5": 94.95,
+    "answer@20": 97.66,
+    "answer@100": 98.88
+  },
+  {
+    "variant": "int8",
+    "n": 100000,
+    "questions": 6489,
+    "model_bytes": 180911061,
+    "encode_s": 124.4,
+    "questions_per_s": 52.2,
+    "cosine_vs_fp32_min": 0.85985,
+    "cosine_vs_fp32_mean": 0.92574,
+    "answer@1": 77.72,
+    "answer@5": 92.4,
+    "answer@20": 96.02,
+    "answer@100": 97.89
+  }
+]

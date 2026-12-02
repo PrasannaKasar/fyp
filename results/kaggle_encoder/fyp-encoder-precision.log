@@ -1,0 +1,46 @@
+[{"stream_name":"stdout","time":33.948650676,"data":"questions: 6489 | torch 2.11.0+cpu | threads 2\n"}
+,{"stream_name":"stderr","time":34.19798363,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":41.331515713,"data":"\rLoading weights:   0%|          | 0/197 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 197/197 [00:00\u003c00:00, 9584.70it/s]\n"}
+,{"stream_name":"stderr","time":41.352732513,"data":"[transformers] \u001b[1mDPRQuestionEncoder LOAD REPORT\u001b[0m from: facebook/dpr-question_encoder-single-nq-base\n"}
+,{"stream_name":"stderr","time":41.352770643,"data":"Key                                             | Status     |  | \n"}
+,{"stream_name":"stderr","time":41.352774659,"data":"------------------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":41.352777536,"data":"question_encoder.bert_model.pooler.dense.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":41.352780388,"data":"question_encoder.bert_model.pooler.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":41.352783242,"data":"\n"}
+,{"stream_name":"stderr","time":41.352786855,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":41.352806047,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":218.642630217,"data":"fp32 {'model_bytes': 435653621, 'encode_s': 176.3, 'questions_per_s': 36.8}\n"}
+,{"stream_name":"stderr","time":219.197359535,"data":"\rLoading weights:   0%|          | 0/197 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 197/197 [00:00\u003c00:00, 6941.06it/s]\n"}
+,{"stream_name":"stderr","time":219.203991414,"data":"[transformers] \u001b[1mDPRQuestionEncoder LOAD REPORT\u001b[0m from: facebook/dpr-question_encoder-single-nq-base\n"}
+,{"stream_name":"stderr","time":219.20402372,"data":"Key                                             | Status     |  | \n"}
+,{"stream_name":"stderr","time":219.204029972,"data":"------------------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":219.204035749,"data":"question_encoder.bert_model.pooler.dense.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":219.204041281,"data":"question_encoder.bert_model.pooler.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":219.204046732,"data":"\n"}
+,{"stream_name":"stderr","time":219.204051773,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":219.20405719,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stderr","time":219.205930635,"data":"/kaggle/src/script.py:30: DeprecationWarning: torch.ao.quantization is deprecated and will be removed in 2.10. \n"}
+,{"stream_name":"stderr","time":219.2059516,"data":"For migrations of users: \n"}
+,{"stream_name":"stderr","time":219.205957601,"data":"1. Eager mode quantization (torch.ao.quantization.quantize, torch.ao.quantization.quantize_dynamic), please migrate to use torchao eager mode quantize_ API instead \n"}
+,{"stream_name":"stderr","time":219.205963126,"data":"2. FX graph mode quantization (torch.ao.quantization.quantize_fx.prepare_fx,torch.ao.quantization.quantize_fx.convert_fx, please migrate to use torchao pt2e quantization API instead (prepare_pt2e, convert_pt2e) \n"}
+,{"stream_name":"stderr","time":219.205970563,"data":"3. pt2e quantization has been migrated to torchao (https://github.com/pytorch/ao/tree/main/torchao/quantization/pt2e) \n"}
+,{"stream_name":"stderr","time":219.205976263,"data":"see https://github.com/pytorch/ao/issues/2259 for more details\n"}
+,{"stream_name":"stderr","time":219.205998836,"data":"  m = torch.ao.quantization.quantize_dynamic(m, {torch.nn.Linear}, dtype=torch.qint8)\n"}
+,{"stream_name":"stdout","time":345.438417778,"data":"int8 {'model_bytes': 180911061, 'encode_s': 124.4, 'questions_per_s': 52.2}\n"}
+,{"stream_name":"stderr","time":345.932883428,"data":"\rLoading weights:   0%|          | 0/197 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 197/197 [00:00\u003c00:00, 9758.92it/s]\n"}
+,{"stream_name":"stderr","time":345.939721686,"data":"[transformers] \u001b[1mDPRQuestionEncoder LOAD REPORT\u001b[0m from: facebook/dpr-question_encoder-single-nq-base\n"}
+,{"stream_name":"stderr","time":345.939762212,"data":"Key                                             | Status     |  | \n"}
+,{"stream_name":"stderr","time":345.939767918,"data":"------------------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":345.939787776,"data":"question_encoder.bert_model.pooler.dense.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":345.939793803,"data":"question_encoder.bert_model.pooler.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":345.93979939,"data":"\n"}
+,{"stream_name":"stderr","time":345.939804972,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":345.939810443,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":1565.584393739,"data":"fp16 {'model_bytes': 217870325, 'encode_s': 1219.2, 'questions_per_s': 5.3}\n"}
+,{"stream_name":"stderr","time":1569.927685993,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1569.927724871,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1570.226657867,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1570.226687059,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1571.196791605,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1572.471871092,"data":"[NbConvertApp] Writing 283448 bytes to __results__.html\n"}
+]

@@ -1,0 +1,13 @@
+{
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "mode": "smoke",
+  "fp32_passages_per_s": 94.67813904666589,
+  "fp16_passages_per_s": 331.95106917852735,
+  "fp16_vs_fp32_min_cosine": 0.9999995827674866,
+  "fp16_vs_fp32_mean_cosine": 1.0,
+  "fp16_top1_agreement": 0.998,
+  "est_hours_1M_fp32": 2.933916747570038,
+  "est_hours_1M_fp16": 0.8368033832973905
+}

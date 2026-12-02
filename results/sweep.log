@@ -1,0 +1,44 @@
+02:22:42 qhnsw_pq96  N=  100,000 nprobe=1,quantizer_efSearch=64  : p50=0.077ms ans@1=37.11 ans@20=49.98
+02:22:52 qhnsw_pq96  N=  100,000 nprobe=2,quantizer_efSearch=64  : p50=0.087ms ans@1=46.86 ans@20=60.84
+02:23:02 qhnsw_pq96  N=  100,000 nprobe=4,quantizer_efSearch=64  : p50=0.096ms ans@1=55.39 ans@20=70.6
+02:23:12 qhnsw_pq96  N=  100,000 nprobe=8,quantizer_efSearch=64  : p50=0.098ms ans@1=62.77 ans@20=78.86
+02:23:22 qhnsw_pq96  N=  100,000 nprobe=16,quantizer_efSearch=64 : p50=0.111ms ans@1=68.75 ans@20=85.47
+02:23:32 qhnsw_pq96  N=  100,000 nprobe=32,quantizer_efSearch=64 : p50=0.153ms ans@1=73.09 ans@20=90.91
+02:23:43 qhnsw_pq96  N=  100,000 nprobe=64,quantizer_efSearch=128: p50=0.235ms ans@1=75.84 ans@20=94.05
+02:23:54 qhnsw_pq96  N=  100,000 nprobe=128,quantizer_efSearch=256: p50=0.414ms ans@1=77.33 ans@20=95.64
+02:24:05 qhnsw_pq96  N=  100,000 nprobe=256,quantizer_efSearch=512: p50=0.768ms ans@1=78.15 ans@20=96.69
+02:24:18 qhnsw_pq96  N=  100,000 nprobe=512,quantizer_efSearch=1024: p50=1.557ms ans@1=78.26 ans@20=96.93
+02:24:29 hnsw_fp32   N=  100,000 efSearch=16                     : p50=0.13ms ans@1=77.69 ans@20=91.23
+02:24:39 hnsw_fp32   N=  100,000 efSearch=32                     : p50=0.191ms ans@1=80.71 ans@20=94.31
+02:24:50 hnsw_fp32   N=  100,000 efSearch=64                     : p50=0.31ms ans@1=82.31 ans@20=96.02
+02:25:01 hnsw_fp32   N=  100,000 efSearch=128                    : p50=0.519ms ans@1=82.91 ans@20=96.73
+02:25:13 hnsw_fp32   N=  100,000 efSearch=256                    : p50=0.92ms ans@1=83.43 ans@20=97.33
+02:25:26 hnsw_fp32   N=  100,000 efSearch=512                    : p50=1.672ms ans@1=83.57 ans@20=97.52
+02:25:36 hnsw_int8   N=  100,000 efSearch=16                     : p50=0.128ms ans@1=78.01 ans@20=91.43
+02:25:46 hnsw_int8   N=  100,000 efSearch=32                     : p50=0.142ms ans@1=80.83 ans@20=94.39
+02:25:56 hnsw_int8   N=  100,000 efSearch=64                     : p50=0.227ms ans@1=82.26 ans@20=95.95
+02:26:07 hnsw_int8   N=  100,000 efSearch=128                    : p50=0.387ms ans@1=82.99 ans@20=96.72
+02:26:18 hnsw_int8   N=  100,000 efSearch=256                    : p50=0.722ms ans@1=83.43 ans@20=97.26
+02:26:30 hnsw_int8   N=  100,000 efSearch=512                    : p50=1.259ms ans@1=83.6 ans@20=97.52
+02:26:52 qhnsw_pq96  N=1,000,000 nprobe=1,quantizer_efSearch=64  : p50=0.131ms ans@1=25.0 ans@20=42.49
+02:27:02 qhnsw_pq96  N=1,000,000 nprobe=2,quantizer_efSearch=64  : p50=0.124ms ans@1=33.1 ans@20=52.69
+02:27:13 qhnsw_pq96  N=1,000,000 nprobe=4,quantizer_efSearch=64  : p50=0.175ms ans@1=39.48 ans@20=61.07
+02:27:24 qhnsw_pq96  N=1,000,000 nprobe=8,quantizer_efSearch=64  : p50=0.183ms ans@1=46.05 ans@20=69.56
+02:27:35 qhnsw_pq96  N=1,000,000 nprobe=16,quantizer_efSearch=64 : p50=0.203ms ans@1=51.36 ans@20=76.51
+02:27:46 qhnsw_pq96  N=1,000,000 nprobe=32,quantizer_efSearch=64 : p50=0.318ms ans@1=55.62 ans@20=81.97
+02:27:57 qhnsw_pq96  N=1,000,000 nprobe=64,quantizer_efSearch=128: p50=0.522ms ans@1=59.1 ans@20=86.47
+02:28:09 qhnsw_pq96  N=1,000,000 nprobe=128,quantizer_efSearch=256: p50=0.996ms ans@1=61.4 ans@20=89.6
+02:28:24 qhnsw_pq96  N=1,000,000 nprobe=256,quantizer_efSearch=512: p50=1.92ms ans@1=62.64 ans@20=91.26
+02:28:42 qhnsw_pq96  N=1,000,000 nprobe=512,quantizer_efSearch=1024: p50=3.937ms ans@1=63.42 ans@20=92.4
+02:28:58 hnsw_fp32   N=1,000,000 efSearch=16                     : p50=0.173ms ans@1=62.78 ans@20=81.72
+02:29:14 hnsw_fp32   N=1,000,000 efSearch=32                     : p50=0.259ms ans@1=67.1 ans@20=86.79
+02:29:31 hnsw_fp32   N=1,000,000 efSearch=64                     : p50=0.412ms ans@1=70.07 ans@20=90.43
+02:29:46 hnsw_fp32   N=1,000,000 efSearch=128                    : p50=0.687ms ans@1=71.88 ans@20=92.57
+02:30:02 hnsw_fp32   N=1,000,000 efSearch=256                    : p50=1.237ms ans@1=72.75 ans@20=93.87
+02:30:20 hnsw_fp32   N=1,000,000 efSearch=512                    : p50=2.276ms ans@1=73.22 ans@20=94.47
+02:30:31 hnsw_int8   N=1,000,000 efSearch=16                     : p50=0.133ms ans@1=63.23 ans@20=82.14
+02:30:42 hnsw_int8   N=1,000,000 efSearch=32                     : p50=0.19ms ans@1=67.19 ans@20=86.95
+02:30:53 hnsw_int8   N=1,000,000 efSearch=64                     : p50=0.299ms ans@1=69.95 ans@20=90.31
+02:31:04 hnsw_int8   N=1,000,000 efSearch=128                    : p50=0.501ms ans@1=71.69 ans@20=92.39
+02:31:17 hnsw_int8   N=1,000,000 efSearch=256                    : p50=0.91ms ans@1=72.62 ans@20=93.71
+02:31:30 hnsw_int8   N=1,000,000 efSearch=512                    : p50=1.719ms ans@1=73.08 ans@20=94.44

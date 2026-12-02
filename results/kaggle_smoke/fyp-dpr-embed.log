@@ -1,0 +1,35 @@
+[{"stream_name":"stdout","time":37.484781569,"data":"device: cuda Tesla T4\n"}
+,{"stream_name":"stdout","time":37.484833518,"data":"torch 2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":37.643985038,"data":"input dir: /kaggle/input/datasets/prasannakasar/fyp-dpr-passages\n"}
+,{"stream_name":"stderr","time":37.98727788,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":44.446940177,"data":"\rLoading weights:   0%|          | 0/197 [00:00\u003c?, ?it/s]\rLoading weights: 100%|██████████| 197/197 [00:00\u003c00:00, 15276.55it/s]\n"}
+,{"stream_name":"stderr","time":44.471818685,"data":"[transformers] \u001b[1mDPRContextEncoder LOAD REPORT\u001b[0m from: facebook/dpr-ctx_encoder-single-nq-base\n"}
+,{"stream_name":"stderr","time":44.471839994,"data":"Key                                        | Status     |  | \n"}
+,{"stream_name":"stderr","time":44.471844506,"data":"-------------------------------------------+------------+--+-\n"}
+,{"stream_name":"stderr","time":44.471853779,"data":"ctx_encoder.bert_model.pooler.dense.bias   | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":44.471857189,"data":"ctx_encoder.bert_model.pooler.dense.weight | UNEXPECTED |  | \n"}
+,{"stream_name":"stderr","time":44.471859715,"data":"\n"}
+,{"stream_name":"stderr","time":44.47186203,"data":"Notes:\n"}
+,{"stream_name":"stderr","time":44.47186448,"data":"- UNEXPECTED:\tcan be ignored when loading from different task/architecture; not ok if you expect identical arch.\n"}
+,{"stream_name":"stdout","time":72.511932395,"data":"fp32: 2000 passages in 21.1s = 95/s\n"}
+,{"stream_name":"stdout","time":78.537085298,"data":"fp16: 2000 passages in 6.0s = 332/s\n"}
+,{"stream_name":"stdout","time":78.572837987,"data":"{\n"}
+,{"stream_name":"stdout","time":78.572867088,"data":"  \"device\": \"cuda\",\n"}
+,{"stream_name":"stdout","time":78.572878994,"data":"  \"gpu\": \"Tesla T4\",\n"}
+,{"stream_name":"stdout","time":78.572884902,"data":"  \"torch\": \"2.11.0+cu130\",\n"}
+,{"stream_name":"stdout","time":78.57289065,"data":"  \"mode\": \"smoke\",\n"}
+,{"stream_name":"stdout","time":78.572896304,"data":"  \"fp32_passages_per_s\": 94.67813904666589,\n"}
+,{"stream_name":"stdout","time":78.572901878,"data":"  \"fp16_passages_per_s\": 331.95106917852735,\n"}
+,{"stream_name":"stdout","time":78.572907387,"data":"  \"fp16_vs_fp32_min_cosine\": 0.9999995827674866,\n"}
+,{"stream_name":"stdout","time":78.572939267,"data":"  \"fp16_vs_fp32_mean_cosine\": 1.0,\n"}
+,{"stream_name":"stdout","time":78.572944977,"data":"  \"fp16_top1_agreement\": 0.998,\n"}
+,{"stream_name":"stdout","time":78.572950202,"data":"  \"est_hours_1M_fp32\": 2.933916747570038,\n"}
+,{"stream_name":"stdout","time":78.572955338,"data":"  \"est_hours_1M_fp16\": 0.8368033832973905\n"}
+,{"stream_name":"stdout","time":78.573167791,"data":"}\n"}
+,{"stream_name":"stderr","time":85.223800529,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":85.223836259,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":85.483475694,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":85.483506707,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":86.315936544,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":87.398729098,"data":"[NbConvertApp] Writing 308798 bytes to __results__.html\n"}
+]
