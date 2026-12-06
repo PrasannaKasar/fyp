@@ -1,0 +1,515 @@
+[
+  {
+    "layer": "layer.10/output/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.10/output/dense/MatMul"
+    ],
+    "cos_loss": 0.022185
+  },
+  {
+    "layer": "layer.9/output/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.9/output/dense/MatMul"
+    ],
+    "cos_loss": 0.011869
+  },
+  {
+    "layer": "layer.2/output/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.2/output/dense/MatMul"
+    ],
+    "cos_loss": 0.00072
+  },
+  {
+    "layer": "embeddings (all)",
+    "nodes": [
+      "/m/question_encoder/bert_model/embeddings/position_embeddings/Gather",
+      "/m/question_encoder/bert_model/embeddings/token_type_embeddings/Gather",
+      "/m/question_encoder/bert_model/embeddings/word_embeddings/Gather"
+    ],
+    "cos_loss": 0.000295
+  },
+  {
+    "layer": "layer.8/output/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.8/output/dense/MatMul"
+    ],
+    "cos_loss": 0.000215
+  },
+  {
+    "layer": "layer.4/intermediate/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.4/intermediate/dense/MatMul"
+    ],
+    "cos_loss": 0.000199
+  },
+  {
+    "layer": "layer.11/attention/self/value",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.11/attention/self/value/MatMul"
+    ],
+    "cos_loss": 0.000192
+  },
+  {
+    "layer": "layer.6/intermediate/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.6/intermediate/dense/MatMul"
+    ],
+    "cos_loss": 0.000191
+  },
+  {
+    "layer": "layer.10/intermediate/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.10/intermediate/dense/MatMul"
+    ],
+    "cos_loss": 0.000183
+  },
+  {
+    "layer": "layer.7/intermediate/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.7/intermediate/dense/MatMul"
+    ],
+    "cos_loss": 0.000182
+  },
+  {
+    "layer": "layer.8/intermediate/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.8/intermediate/dense/MatMul"
+    ],
+    "cos_loss": 0.000182
+  },
+  {
+    "layer": "layer.5/intermediate/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.5/intermediate/dense/MatMul"
+    ],
+    "cos_loss": 0.000166
+  },
+  {
+    "layer": "layer.3/intermediate/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.3/intermediate/dense/MatMul"
+    ],
+    "cos_loss": 0.000145
+  },
+  {
+    "layer": "layer.10/attention/self/value",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.10/attention/self/value/MatMul"
+    ],
+    "cos_loss": 0.000141
+  },
+  {
+    "layer": "layer.9/intermediate/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.9/intermediate/dense/MatMul"
+    ],
+    "cos_loss": 0.000128
+  },
+  {
+    "layer": "layer.11/intermediate/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.11/intermediate/dense/MatMul"
+    ],
+    "cos_loss": 0.000124
+  },
+  {
+    "layer": "layer.11/output/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.11/output/dense/MatMul"
+    ],
+    "cos_loss": 0.000118
+  },
+  {
+    "layer": "layer.9/attention/self/value",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.9/attention/self/value/MatMul"
+    ],
+    "cos_loss": 0.000107
+  },
+  {
+    "layer": "layer.8/attention/self/value",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.8/attention/self/value/MatMul"
+    ],
+    "cos_loss": 9.9e-05
+  },
+  {
+    "layer": "layer.1/intermediate/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.1/intermediate/dense/MatMul"
+    ],
+    "cos_loss": 7.6e-05
+  },
+  {
+    "layer": "layer.11/attention/self/key",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.11/attention/self/key/MatMul"
+    ],
+    "cos_loss": 6.6e-05
+  },
+  {
+    "layer": "layer.4/output/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.4/output/dense/MatMul"
+    ],
+    "cos_loss": 6.3e-05
+  },
+  {
+    "layer": "layer.2/intermediate/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.2/intermediate/dense/MatMul"
+    ],
+    "cos_loss": 5.5e-05
+  },
+  {
+    "layer": "layer.5/output/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.5/output/dense/MatMul"
+    ],
+    "cos_loss": 4.6e-05
+  },
+  {
+    "layer": "layer.0/intermediate/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.0/intermediate/dense/MatMul"
+    ],
+    "cos_loss": 4.5e-05
+  },
+  {
+    "layer": "layer.7/attention/self/value",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.7/attention/self/value/MatMul"
+    ],
+    "cos_loss": 4.4e-05
+  },
+  {
+    "layer": "layer.3/output/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.3/output/dense/MatMul"
+    ],
+    "cos_loss": 4.3e-05
+  },
+  {
+    "layer": "layer.6/attention/self/value",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.6/attention/self/value/MatMul"
+    ],
+    "cos_loss": 3.5e-05
+  },
+  {
+    "layer": "layer.5/attention/self/value",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.5/attention/self/value/MatMul"
+    ],
+    "cos_loss": 3.3e-05
+  },
+  {
+    "layer": "layer.6/output/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.6/output/dense/MatMul"
+    ],
+    "cos_loss": 2.8e-05
+  },
+  {
+    "layer": "layer.11/attention/self/query",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.11/attention/self/query/MatMul"
+    ],
+    "cos_loss": 2.6e-05
+  },
+  {
+    "layer": "layer.0/output/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.0/output/dense/MatMul"
+    ],
+    "cos_loss": 2.4e-05
+  },
+  {
+    "layer": "layer.7/output/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.7/output/dense/MatMul"
+    ],
+    "cos_loss": 2.3e-05
+  },
+  {
+    "layer": "layer.10/attention/self/key",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.10/attention/self/key/MatMul"
+    ],
+    "cos_loss": 2.2e-05
+  },
+  {
+    "layer": "layer.4/attention/self/value",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.4/attention/self/value/MatMul"
+    ],
+    "cos_loss": 2.1e-05
+  },
+  {
+    "layer": "layer.11/attention/output/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.11/attention/output/dense/MatMul"
+    ],
+    "cos_loss": 1.8e-05
+  },
+  {
+    "layer": "layer.1/output/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.1/output/dense/MatMul"
+    ],
+    "cos_loss": 1.7e-05
+  },
+  {
+    "layer": "layer.10/attention/self/query",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.10/attention/self/query/MatMul"
+    ],
+    "cos_loss": 1.4e-05
+  },
+  {
+    "layer": "layer.9/attention/self/key",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.9/attention/self/key/MatMul"
+    ],
+    "cos_loss": 1.3e-05
+  },
+  {
+    "layer": "layer.10/attention/output/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.10/attention/output/dense/MatMul"
+    ],
+    "cos_loss": 1.2e-05
+  },
+  {
+    "layer": "layer.3/attention/self/value",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.3/attention/self/value/MatMul"
+    ],
+    "cos_loss": 7e-06
+  },
+  {
+    "layer": "layer.8/attention/output/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.8/attention/output/dense/MatMul"
+    ],
+    "cos_loss": 6e-06
+  },
+  {
+    "layer": "layer.9/attention/self/query",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.9/attention/self/query/MatMul"
+    ],
+    "cos_loss": 6e-06
+  },
+  {
+    "layer": "layer.9/attention/output/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.9/attention/output/dense/MatMul"
+    ],
+    "cos_loss": 6e-06
+  },
+  {
+    "layer": "layer.0/attention/self/value",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.0/attention/self/value/MatMul"
+    ],
+    "cos_loss": 5e-06
+  },
+  {
+    "layer": "layer.8/attention/self/key",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.8/attention/self/key/MatMul"
+    ],
+    "cos_loss": 4e-06
+  },
+  {
+    "layer": "layer.1/attention/self/value",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.1/attention/self/value/MatMul"
+    ],
+    "cos_loss": 3e-06
+  },
+  {
+    "layer": "layer.2/attention/self/value",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.2/attention/self/value/MatMul"
+    ],
+    "cos_loss": 3e-06
+  },
+  {
+    "layer": "layer.5/attention/output/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.5/attention/output/dense/MatMul"
+    ],
+    "cos_loss": 3e-06
+  },
+  {
+    "layer": "layer.6/attention/output/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.6/attention/output/dense/MatMul"
+    ],
+    "cos_loss": 3e-06
+  },
+  {
+    "layer": "layer.7/attention/output/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.7/attention/output/dense/MatMul"
+    ],
+    "cos_loss": 3e-06
+  },
+  {
+    "layer": "layer.8/attention/self/query",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.8/attention/self/query/MatMul"
+    ],
+    "cos_loss": 3e-06
+  },
+  {
+    "layer": "layer.0/attention/output/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.0/attention/output/dense/MatMul"
+    ],
+    "cos_loss": 2e-06
+  },
+  {
+    "layer": "layer.1/attention/output/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.1/attention/output/dense/MatMul"
+    ],
+    "cos_loss": 2e-06
+  },
+  {
+    "layer": "layer.3/attention/output/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.3/attention/output/dense/MatMul"
+    ],
+    "cos_loss": 2e-06
+  },
+  {
+    "layer": "layer.4/attention/output/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.4/attention/output/dense/MatMul"
+    ],
+    "cos_loss": 2e-06
+  },
+  {
+    "layer": "layer.6/attention/self/key",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.6/attention/self/key/MatMul"
+    ],
+    "cos_loss": 2e-06
+  },
+  {
+    "layer": "layer.7/attention/self/key",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.7/attention/self/key/MatMul"
+    ],
+    "cos_loss": 2e-06
+  },
+  {
+    "layer": "layer.0/attention/self/query",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.0/attention/self/query/MatMul"
+    ],
+    "cos_loss": 1e-06
+  },
+  {
+    "layer": "layer.0/attention/self/key",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.0/attention/self/key/MatMul"
+    ],
+    "cos_loss": 1e-06
+  },
+  {
+    "layer": "layer.1/attention/self/query",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.1/attention/self/query/MatMul"
+    ],
+    "cos_loss": 1e-06
+  },
+  {
+    "layer": "layer.1/attention/self/key",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.1/attention/self/key/MatMul"
+    ],
+    "cos_loss": 1e-06
+  },
+  {
+    "layer": "layer.2/attention/self/key",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.2/attention/self/key/MatMul"
+    ],
+    "cos_loss": 1e-06
+  },
+  {
+    "layer": "layer.2/attention/output/dense",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.2/attention/output/dense/MatMul"
+    ],
+    "cos_loss": 1e-06
+  },
+  {
+    "layer": "layer.3/attention/self/query",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.3/attention/self/query/MatMul"
+    ],
+    "cos_loss": 1e-06
+  },
+  {
+    "layer": "layer.3/attention/self/key",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.3/attention/self/key/MatMul"
+    ],
+    "cos_loss": 1e-06
+  },
+  {
+    "layer": "layer.4/attention/self/query",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.4/attention/self/query/MatMul"
+    ],
+    "cos_loss": 1e-06
+  },
+  {
+    "layer": "layer.4/attention/self/key",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.4/attention/self/key/MatMul"
+    ],
+    "cos_loss": 1e-06
+  },
+  {
+    "layer": "layer.5/attention/self/query",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.5/attention/self/query/MatMul"
+    ],
+    "cos_loss": 1e-06
+  },
+  {
+    "layer": "layer.5/attention/self/key",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.5/attention/self/key/MatMul"
+    ],
+    "cos_loss": 1e-06
+  },
+  {
+    "layer": "layer.6/attention/self/query",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.6/attention/self/query/MatMul"
+    ],
+    "cos_loss": 1e-06
+  },
+  {
+    "layer": "layer.7/attention/self/query",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.7/attention/self/query/MatMul"
+    ],
+    "cos_loss": 1e-06
+  },
+  {
+    "layer": "layer.2/attention/self/query",
+    "nodes": [
+      "/m/question_encoder/bert_model/encoder/layer.2/attention/self/query/MatMul"
+    ],
+    "cos_loss": 0.0
+  }
+]

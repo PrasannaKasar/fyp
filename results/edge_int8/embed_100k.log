@@ -1,0 +1,29 @@
+01:25:15 subset 100,000: 100,000 passages, 0 rows already done, 100,000 to embed
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 60290.25it/s]
+01:30:39 4,096/100,000 passages  12.7/s  eta 126 min
+01:36:05 8,192/100,000 passages  12.6/s  eta 121 min
+01:41:41 12,288/100,000 passages  12.5/s  eta 117 min
+01:47:20 16,384/100,000 passages  12.4/s  eta 113 min
+01:52:57 20,480/100,000 passages  12.3/s  eta 107 min
+01:58:40 24,576/100,000 passages  12.3/s  eta 102 min
+02:04:19 28,672/100,000 passages  12.2/s  eta 97 min
+02:10:02 32,768/100,000 passages  12.2/s  eta 92 min
+02:15:45 36,864/100,000 passages  12.2/s  eta 86 min
+02:21:34 40,960/100,000 passages  12.1/s  eta 81 min
+02:27:26 45,056/100,000 passages  12.1/s  eta 76 min
+02:33:18 49,152/100,000 passages  12.0/s  eta 70 min
+02:39:24 53,248/100,000 passages  12.0/s  eta 65 min
+02:45:43 57,344/100,000 passages  11.9/s  eta 60 min
+02:51:46 61,440/100,000 passages  11.8/s  eta 54 min
+02:57:37 65,536/100,000 passages  11.8/s  eta 49 min
+03:04:20 69,632/100,000 passages  11.7/s  eta 43 min
+03:10:41 73,728/100,000 passages  11.7/s  eta 38 min
+03:17:09 77,824/100,000 passages  11.6/s  eta 32 min
+03:23:45 81,920/100,000 passages  11.5/s  eta 26 min
+03:30:39 86,016/100,000 passages  11.4/s  eta 20 min
+03:37:34 90,112/100,000 passages  11.4/s  eta 15 min
+03:44:45 94,208/100,000 passages  11.3/s  eta 9 min
+03:52:17 98,304/100,000 passages  11.1/s  eta 3 min
+03:55:50 100,000/100,000 passages  11.1/s  eta 0 min
+03:55:50 done

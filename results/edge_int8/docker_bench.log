@@ -1,0 +1,36 @@
+15:50:53 iot-512m  enc:torch_fp32                             oom
+15:50:56 iot-512m  enc:torch_int8                             oom
+15:50:56 iot-512m  enc:onnx_fp32                              oom
+15:51:00 iot-512m  enc:onnx_int8_dyn_pc                       peak   283.2 MB | total p50     9.27 ms (enc 9.27, search 0.0)
+15:51:04 iot-512m  enc:onnx_int8_mixed2                       peak   294.5 MB | total p50    10.42 ms (enc 10.42, search 0.0)
+15:51:07 iot-512m  DPR baseline: torch_fp32 + flat_fp32       oom
+15:51:09 iot-512m  paper2 index: torch_fp32 + qhnsw_pq96      oom
+15:51:12 iot-512m  old INT8: torch_int8 + qhnsw_pq96          oom
+15:51:17 iot-512m  ours: onnx_int8_mixed2 + qhnsw_pq96        peak   331.8 MB | total p50    11.84 ms (enc 10.44, search 1.38)
+15:51:28 iot-512m  ours: onnx_int8_mixed2 + pq96              peak   397.3 MB | total p50    34.61 ms (enc 11.17, search 23.37)
+15:51:29 iot-512m  ours: onnx_int8_mixed2 + hnsw_int8         oom
+15:51:30 iot-512m  onnx_fp32 + qhnsw_pq96                     oom
+15:51:41 pi4-4g    enc:torch_fp32                             peak   797.5 MB | total p50    23.00 ms (enc 23.0, search 0.0)
+15:51:48 pi4-4g    enc:torch_int8                             peak   652.3 MB | total p50    11.38 ms (enc 11.38, search 0.0)
+15:51:54 pi4-4g    enc:onnx_fp32                              peak   716.5 MB | total p50    14.70 ms (enc 14.7, search 0.0)
+15:51:57 pi4-4g    enc:onnx_int8_dyn_pc                       peak   284.2 MB | total p50     6.18 ms (enc 6.18, search 0.0)
+15:51:59 pi4-4g    enc:onnx_int8_mixed2                       peak   293.6 MB | total p50     6.38 ms (enc 6.38, search 0.0)
+15:53:03 pi4-4g    DPR baseline: torch_fp32 + flat_fp32       peak  3742.2 MB | total p50   177.25 ms (enc 24.72, search 151.99)
+15:53:15 pi4-4g    paper2 index: torch_fp32 + qhnsw_pq96      peak   925.8 MB | total p50    24.62 ms (enc 22.96, search 1.59)
+15:53:23 pi4-4g    old INT8: torch_int8 + qhnsw_pq96          peak   703.0 MB | total p50    13.60 ms (enc 11.9, search 1.72)
+15:53:26 pi4-4g    ours: onnx_int8_mixed2 + qhnsw_pq96        peak   330.8 MB | total p50     8.48 ms (enc 6.68, search 1.77)
+15:53:39 pi4-4g    ours: onnx_int8_mixed2 + pq96              peak   395.2 MB | total p50    35.87 ms (enc 7.33, search 28.51)
+15:53:43 pi4-4g    ours: onnx_int8_mixed2 + hnsw_int8         peak  1296.6 MB | total p50     8.21 ms (enc 6.68, search 1.5)
+15:53:49 pi4-4g    onnx_fp32 + qhnsw_pq96                     peak   740.5 MB | total p50    15.99 ms (enc 14.02, search 1.92)
+15:53:59 phone-6g  enc:torch_fp32                             peak   797.6 MB | total p50    17.00 ms (enc 16.99, search 0.0)
+15:54:05 phone-6g  enc:torch_int8                             peak   652.5 MB | total p50    10.28 ms (enc 10.27, search 0.0)
+15:54:10 phone-6g  enc:onnx_fp32                              peak   716.4 MB | total p50    12.03 ms (enc 12.02, search 0.0)
+15:54:13 phone-6g  enc:onnx_int8_dyn_pc                       peak   285.3 MB | total p50     5.40 ms (enc 5.4, search 0.0)
+15:54:15 phone-6g  enc:onnx_int8_mixed2                       peak   292.4 MB | total p50     5.39 ms (enc 5.39, search 0.0)
+15:55:04 phone-6g  DPR baseline: torch_fp32 + flat_fp32       peak  3742.6 MB | total p50   132.00 ms (enc 18.71, search 113.26)
+15:55:14 phone-6g  paper2 index: torch_fp32 + qhnsw_pq96      peak   924.3 MB | total p50    19.33 ms (enc 17.27, search 2.03)
+15:55:22 phone-6g  old INT8: torch_int8 + qhnsw_pq96          peak   702.4 MB | total p50    12.63 ms (enc 10.57, search 2.07)
+15:55:25 phone-6g  ours: onnx_int8_mixed2 + qhnsw_pq96        peak   330.9 MB | total p50     7.70 ms (enc 5.75, search 1.92)
+15:55:38 phone-6g  ours: onnx_int8_mixed2 + pq96              peak   396.7 MB | total p50    38.04 ms (enc 6.49, search 31.6)
+15:55:42 phone-6g  ours: onnx_int8_mixed2 + hnsw_int8         peak  1297.6 MB | total p50     6.74 ms (enc 5.22, search 1.5)
+15:55:48 phone-6g  onnx_fp32 + qhnsw_pq96                     peak   740.1 MB | total p50    13.86 ms (enc 11.8, search 2.02)

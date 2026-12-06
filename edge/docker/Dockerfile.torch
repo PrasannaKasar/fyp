@@ -1,0 +1,7 @@
+# Baseline runtime: PyTorch (CPU) + transformers + FAISS, as the original src/ pipeline runs it.
+FROM python:3.14-slim
+RUN pip install --no-cache-dir torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu \
+ && pip install --no-cache-dir transformers==5.25.1 tokenizers==0.23.3 faiss-cpu==1.16.0 numpy==2.5.5
+COPY bench_edge.py /app/bench_edge.py
+ENV PYTHONDONTWRITEBYTECODE=1 HF_HUB_OFFLINE=1 TRANSFORMERS_VERBOSITY=error
+WORKDIR /app

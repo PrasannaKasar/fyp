@@ -1,0 +1,98 @@
+[
+  {
+    "variant": "pytorch_fp16 (known: 0 pts lost)",
+    "cos_mean": 1.0,
+    "cos_p1": 1.0,
+    "cos_min": 1.0,
+    "top1_agree": 99.91,
+    "top10_overlap": 9.99
+  },
+  {
+    "variant": "pytorch_int8_dyn (known: -6.0 pts top-1)",
+    "cos_mean": 0.92574,
+    "cos_p1": 0.89334,
+    "cos_min": 0.85985,
+    "top1_agree": 50.21,
+    "top10_overlap": 6.4
+  },
+  {
+    "variant": "onnx_fp32",
+    "cos_mean": 1.0,
+    "cos_p1": 1.0,
+    "cos_min": 1.0,
+    "top1_agree": 100.0,
+    "top10_overlap": 10.0,
+    "model_mb": 415.7,
+    "encode_all_s": 48.1
+  },
+  {
+    "variant": "onnx_int8_dyn",
+    "cos_mean": 0.94338,
+    "cos_p1": 0.90965,
+    "cos_min": 0.88791,
+    "top1_agree": 57.71,
+    "top10_overlap": 6.99,
+    "model_mb": 104.6,
+    "encode_all_s": 20.1
+  },
+  {
+    "variant": "onnx_int8_dyn_pc",
+    "cos_mean": 0.95252,
+    "cos_p1": 0.9198,
+    "cos_min": 0.89313,
+    "top1_agree": 63.25,
+    "top10_overlap": 7.39,
+    "model_mb": 105.0,
+    "encode_all_s": 21.0
+  },
+  {
+    "variant": "onnx_int8_mixed1",
+    "cos_mean": 0.98175,
+    "cos_p1": 0.96485,
+    "cos_min": 0.94392,
+    "top1_agree": 75.07,
+    "top10_overlap": 8.32,
+    "model_mb": 111.8,
+    "encode_all_s": 22.3
+  },
+  {
+    "variant": "onnx_int8_mixed2",
+    "cos_mean": 0.99536,
+    "cos_p1": 0.99216,
+    "cos_min": 0.98627,
+    "top1_agree": 85.27,
+    "top10_overlap": 8.96,
+    "model_mb": 118.5,
+    "encode_all_s": 22.9
+  },
+  {
+    "variant": "onnx_int8_mixed3",
+    "cos_mean": 0.99625,
+    "cos_p1": 0.99399,
+    "cos_min": 0.99,
+    "top1_agree": 87.81,
+    "top10_overlap": 9.1,
+    "model_mb": 125.3,
+    "encode_all_s": 24.3
+  },
+  {
+    "variant": "onnx_int8_mixed4",
+    "cos_mean": 0.99658,
+    "cos_p1": 0.99457,
+    "cos_min": 0.99243,
+    "top1_agree": 87.93,
+    "top10_overlap": 9.15,
+    "model_mb": 193.4,
+    "encode_all_s": 24.3
+  },
+  {
+    "variant": "onnx_int8_static",
+    "cos_mean": 0.86519,
+    "cos_p1": 0.82181,
+    "cos_min": 0.78855,
+    "top1_agree": 28.74,
+    "top10_overlap": 4.55,
+    "model_mb": 173.4,
+    "encode_all_s": 67.1
+  }
+]
